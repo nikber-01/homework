@@ -1,0 +1,65 @@
+body {
+    font-family: sans-serif;
+    background-color: rgb(142, 103, 103);
+
+}
+.form {
+  border: 1px solid #000000;
+  border-radius: 15px;
+  max-width: 300px;
+  padding: 15px;
+  margin: 10%;
+  background-color: rgb(156, 168, 171);
+}
+.form-1 {
+     border: none;
+     padding: 0;
+}
+
+.legend {
+      font-weight: 700;
+      padding: 0;
+      margin-bottom: 10px;
+}
+.sms {
+    resize: vertical;
+    min-width: 230px;
+    min-height: 50px;
+     padding: 5px 12px;
+     margin-bottom: 1px;
+     border-radius: 6px;
+     background-color: rgb(218, 234, 228);
+   
+}
+.title {
+    display: block;
+  
+}
+.label {
+    display: block;
+    margin-bottom: 5px;
+}
+.input {
+    outline: none;
+    border: 1px solid #000000;
+     border-radius: 6px;
+     min-width: 230px;
+     padding: 5px 12px;
+     margin-bottom:7px;
+     background-color: rgb(218, 234, 228);
+
+}
+.check {
+    cursor: pointer;
+    background-color: rgb(218, 234, 228);
+}
+.check-text {
+    font-size: 14px;
+}
+.button {
+  border: none;
+  border-radius: 10px;
+  padding: 5px 15px;
+  cursor: pointer;
+  background-color: rgb(218, 234, 228);
+}

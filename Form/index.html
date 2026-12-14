@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Отправка формы</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+   <form class="form">
+    <fieldset class="form-1">
+             <legend class="legend">Ваши личные данные</legend>
+             <label for="name" class="label"> Ваше имя
+             <input id="name" class="input" type="text" placeholder="Имя" name="name" inputmode="name" required>
+            </label>
+             <label for="age" class="label"> Ваш возраст
+             <input id="age" class="input" type="number" placeholder="Возраст" name="age" inputmode="age" required>
+            </label>
+             <label for="number" class="label"> Ваш номер телефона
+             <input id="number" class="input" id="tel" type="tel" placeholder="Номер телефона" name="phone" inputmode="phone" required>
+            </label>
+             <label for="email" class="label"> Ваша почта
+             <input id="email" class="input" type="email" placeholder="Почта" name="email" inputmode="email" required>
+            </label>
+            <label for="massage" class="label">
+                Сообщение 
+            <textarea itemid="massage" class="sms" name="massage" id="" placeholder="Ваше сообщение" required></textarea>
+            </label>
+            <label class="label">
+            <input class="check" type="checkbox" name="ok" value="ok" required/>
+            <span class="check-text">Я принимаю правила</span>
+        </label>
+            <button class="button">Отправить</button>
+      </form>
+    </fieldset>
+</body>
+</html>
