@@ -1,5 +1,5 @@
 html {
-    font-family: Ubuntu, sant-serif;
+    font-family: ubuntu, sant-serif;
     font-weight: 400;
 }
 body * {
@@ -46,7 +46,7 @@ margin-bottom: 40px;
 }
 .article-text {
     margin-bottom: 20px;
-    font-family: "Ubuntu", sans-serif;
+    font-family: "ubuntu", sans-serif;
     font-weight: 400;
 font-size: 16px;
 line-height: 130%;
@@ -64,6 +64,10 @@ color: #535755;
 .article-item {
     margin-bottom: 12px;
 }
+.image {
+    width: 100%;
+}
 .video {
     margin-bottom: 40px;
+    width: 100%;
 }
