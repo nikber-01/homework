@@ -16,6 +16,7 @@ ul {
      max-width: 1320px;
      justify-content: center;
     flex-wrap: wrap;
+    gap: 10px;
     border-bottom: 1px solid #675f5f;
     padding: 15px 0 15px 0;
     margin: 0 auto;
